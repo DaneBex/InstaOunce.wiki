@@ -1,7 +1,9 @@
-# Images
+# 0. User Authentication
 
-# Likes
+# 1. Images
 
-# Commenting on images
+# 2. Likes
 
-# Following & Photo feed
+# 3. Commenting on images
+
+# 4. Following & Photo feed
