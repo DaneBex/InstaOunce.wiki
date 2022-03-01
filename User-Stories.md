@@ -1,7 +1,9 @@
 # Users
 ## Sign Up
 * As a new User, I want to be able to sign up for the website via a sign-up form.
-When I'm on the /signup page: 1. I would like to be able to enter my email, username, and preferred password on a clearly laid out form. 2. After signing up, I want to be redirected to a newsfeed.
+When I'm on the /signup page: 
+ - 1. I would like to be able to enter my email, username, and preferred password on a clearly laid out form. 
+ - 2. After signing up, I want to be redirected to a newsfeed.
 * When I enter invalid data on the sign-up form: When I enter invalid data on the sign-up form:
 I would like the website to inform me of the validations I failed to pass.
 ## Log In
