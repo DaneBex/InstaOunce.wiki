@@ -5,7 +5,7 @@ When I'm on the /signup page: 1. I would like to be able to enter my email, user
 * When I enter invalid data on the sign-up form: When I enter invalid data on the sign-up form:
 I would like the website to inform me of the validations I failed to pass.
 ## Log In
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form
+* As a registered and authorized user, I want to be able to log in to the website via a log-in form
 * When I'm on the /login page: 1. I would like to be able to enter my email and password on a clearly laid out form. 2. After logging in, I want to be redirected to the homepage.
 * When I enter invalid data on the log-in form: I would like the website to inform me of the validations I failed to pass.
 ## Demo User
@@ -14,11 +14,11 @@ I would like the website to inform me of the validations I failed to pass.
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar
-*While on any page of the site: I can log out of my account and be redirected to a page displaying recent CookNook questions.
+* While on any page of the site: I can log out of my account and be redirected to a page displaying recent posts.
 ## Posts
 * As a logged in user, I want to be able to post new pictures.
 * When I click the add Post in the nav bar: I can write and submit a new picture.
-So that I post pictures to the InstaOunce community.
+So that I can post pictures to the InstaOunce community.
 ### Viewing Posts
 * As a logged in user, I want to be able to view a selection of the most recent Posts.
 * When I'm on the /posts page: I can view the ten most recently posted pictures.
