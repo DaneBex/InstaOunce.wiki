@@ -19,9 +19,14 @@ So that I can test the site's features and functionality without needing to stop
 * As a logged in user, I want to be able to post new pictures.
 * When I click the add Post in the nav bar: I can write and submit a new picture.
 So that I post pictures to the InstaOunce community.
-## Viewing Posts
+### Viewing Posts
 * As a logged in user, I want to be able to view a selection of the most recent Posts.
 * When I'm on the /posts page: I can view the ten most recently posted pictures.
+### Updating Posts
+* As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that my post appears.
+### Deleting Posts
+* As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the question anywhere that my post appears.
+
 
 
 
