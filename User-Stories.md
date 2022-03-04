@@ -35,10 +35,18 @@ So that I can post pictures to the InstaOunce community.
 * As a logged in user, I want to be able to add comment(s) to posts.
 * When I click the add comment icon in the comments area of the post: I can write and submit a new comment.
 So that I can give feedback/opinion on a post to and interact the InstaOunce community.
-* As a logged in user I want to be able to edit and/or delete any comments that belong to me.
-* When I click the edit or delete icons in the comments section of the post: I can edit a comment that I've previously posted,
-I can delete a comment that I've previously posted. I am not able to edit or delete any comments that I did not post.
-So that I have the option to edit my comments or delete them entirely should I choose to do so.
+### Viewing Comments
+* As a logged in user I want to be able to view comments from other users and any comments that I post.
+* When I'm on an image post, I can view the most recents comments belonging to that post.
+### Updating Comments
+* As a logged in user I want to be able to edit any comments that I have posted.
+* When I click the edit icon in the comments section of the post: I can edit a comment that I've previously posted,
+I am not able to edit any comments that I did not post.
+### Deleting Comments
+* As a logged in user I want to be able to delete any comments that I have posted.
+* When I click the delete icon in the comments section of the post: I can delete a comment that I've previously posted,
+I am not able to delete any comments that I did not post.
+
 
 
 
