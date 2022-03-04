@@ -34,7 +34,7 @@ So that I can post pictures to the InstaOunce community.
 ## Comments
 * As a logged in user, I want to be able to add comment(s) to posts.
 * When I click the add comment icon in the comments area of the post: I can write and submit a new comment.
-So that I can give feedback/opinion on a post to and interact the InstaOunce community.
+So that I can give feedback/opinion on a post and interact the InstaOunce community.
 ### Viewing Comments
 * As a logged in user I want to be able to view comments from other users and any comments that I post.
 * When I'm on an image post, I can view the most recents comments belonging to that post.
