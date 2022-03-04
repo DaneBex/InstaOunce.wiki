@@ -26,7 +26,11 @@ So that I can post pictures to the InstaOunce community.
 * As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that my post appears.
 ### Deleting Posts
 * As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the question anywhere that my post appears.
-
+## Likes
+* As a logged in user, I want to be able to like a post.
+* When I click the like button my like is added to that post
+### Deleting Likes
+* If I click the like button a second time my like is removed from a post
 
 
 
