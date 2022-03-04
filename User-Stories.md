@@ -49,8 +49,8 @@ I am not able to edit any comments that I did not post.
 I am not able to delete any comments that I did not post.
 
 # Follows
-* as a User, I want to be able to go to another Users Profile and follow him/her to see their posts on the main page
-* as a User, I want to be able to go to another Users Profile and unfollow him/her to see their posts on the main page
+* as a User, I want to be able to go to other User Profiles and follow them to see their posts on my main page.
+* as a User, I want to be able to go to other User Profiles that I've followed before and unfollow them to remove and stop rendering their posts on my main page.
 
 
 
