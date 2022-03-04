@@ -32,6 +32,7 @@ So that I can post pictures to the InstaOunce community.
 ### Deleting Likes
 * If I click the like button a second time my like is removed from a post
 ## Comments
+### Adding Comments
 * As a logged in user, I want to be able to add comment(s) to posts.
 * When I click the add comment icon in the comments area of the post: I can write and submit a new comment.
 So that I can give feedback/opinion on a post and interact the InstaOunce community.
