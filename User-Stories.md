@@ -47,6 +47,9 @@ I am not able to edit any comments that I did not post.
 * When I click the delete icon in the comments section of the post: I can delete a comment that I've previously posted,
 I am not able to delete any comments that I did not post.
 
+# Follows
+* as a User, I want to be able to go to another Users Profile and follow/unfollow him/her to see their posts on the main page
+
 
 
 
